@@ -20,3 +20,20 @@ ilamathi portfolio
 - LinkedIn: https://www.linkedin.com/in/ilamathi-t-398997389?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
 
 ✨ Always learning, always building!
+
+💻 Technical Skills
+
+Programming Languages
+
+"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+"Java" (https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+Tools
+
+"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+Currently Exploring
+
+"Data Science" (https://img.shields.io/badge/Data_Science-4285F4?style=for-the-badge)
+"Machine Learning" (https://img.shields.io/badge/Machine_Learning-00A86B?style=for-the-badge)
