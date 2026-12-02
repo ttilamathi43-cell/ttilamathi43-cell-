@@ -21,22 +21,21 @@ ilamathi portfolio
 
 ✨ Always learning, always building!
 
-💻 Technical Skills
 
-Programming Languages
-💻 Technical Skills
+### 💻 Technical Skills
 
-Programming Languages
+**Programming Languages**
 
-"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-"Java" (https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-Tools
+**Tools**
 
-"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-Currently Exploring
+**Currently Exploring**
 
-"Data Science" (https://img.shields.io/badge/Data_Science-4285F4?style=for-the-badge)
-"Machine Learning" (https://img.shields.io/badge/Machine_Learning-00A86B?style=for-the-badge)
+![Data Science](https://img.shields.io/badge/Data_Science-4285F4?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-00A86B?style=for-the-badge)
+
