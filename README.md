@@ -39,3 +39,10 @@ ilamathi portfolio
 ![Data Science](https://img.shields.io/badge/Data_Science-4285F4?style=for-the-badge)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-00A86B?style=for-the-badge)
 
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ttilamathi43-cell&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ttilamathi43-cell&layout=compact&theme=tokyonight)
+
