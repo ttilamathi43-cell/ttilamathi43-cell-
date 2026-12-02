@@ -46,3 +46,8 @@ ilamathi portfolio
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ttilamathi43-cell&layout=compact&theme=tokyonight)
 
+
+git remote add origin https://github.com/ttilamathi43-cell/ttilamathi43-cell.git
+git branch -M main
+git push -u origin main
+
